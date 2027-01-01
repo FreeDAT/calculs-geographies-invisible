@@ -1,0 +1,20 @@
+LICENCE
+
+Copyright (c) 2026 Linda Ben Rais. Tous droits réservés.
+
+1. Le code de ce dépôt, ses textes, ses cartes et ses figures sont mis à disposition
+   pour être lus et pour permettre la vérification des calculs.
+
+2. Toute autre utilisation (copie, modification, intégration dans un autre travail,
+   diffusion, usage pédagogique ou commercial) demande l'autorisation écrite et
+   préalable de Linda Ben Rais. La demande se fait depuis la plateforme où ce dépôt
+   est publié, en précisant l'usage prévu.
+
+3. Une utilisation autorisée cite la source :
+   Ben Rais, L. (2026). Calculs publics de la thèse « Géographies de l'invisible ».
+
+4. Les données publiques du dossier data/ n'appartiennent pas à l'autrice. Elles
+   restent soumises à la licence de leur producteur, indiquée fichier par fichier dans
+   manifeste_donnees.csv. La présente licence n'y ajoute aucune restriction.
+
+5. Le code est fourni sans garantie.
